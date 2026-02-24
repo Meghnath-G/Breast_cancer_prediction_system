@@ -2,6 +2,11 @@
 
 A deep learning-based system for breast cancer classification using medical imaging data.
 
+##Dataset link
+
+CBIS-DDSM breast cancer dataset
+Link : https://www.kaggle.com/datasets/awsaf49/cbis-ddsm-breast-cancer-image-dataset
+
 ## Project Structure
 
 - **train.py** - Main training script for the deep learning model
@@ -47,3 +52,4 @@ The system implements:
 ## License
 
 This project is for educational and research purposes.
+
